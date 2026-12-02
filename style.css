@@ -1,22 +1,23 @@
-:root{
-    --cor-fundo:#a9bdb0;
-    --cor-texto:#333131;
-    --cor-principal:#29a85e;
-    --cor-secundaria:#7171cf;
+:root {
+    --cor-fundo: #a9bdb0;
+    --cor-texto: #333131;
+    --cor-principal: #29a85e;
+    --cor-secundaria: #7171cf;
     --cor-hover: #471e17;
-    --cor-superficie:#ffffff;
-    --cor-card:#5d5a7c;
-    --cor-legenda:#0a0a0a;
-    --cor-clara: #161515;
-    --cor-rodape:#236d33;
+    --cor-superficie: #ffffff;
+    --cor-card: #d9d8eb;
+    --cor-legenda: #0a0a0a;
+    --cor-clara: #ffffff;
+    --cor-rodape: #236d33;
 }
-.tema-escuro {
-    --cor-fundo:black;
-    --cor-texto:black;
-    --cor-principal:black;
-    --cor-superficie:black;
-    --cor-card:black;
 
+.tema-escuro {
+    --cor-fundo: #121212;
+    --cor-texto: #e0e0e0;
+    --cor-principal: #2ecc71;
+    --cor-superficie: #1e1e1e;
+    --cor-card: #2c2b3c;
+    --cor-legenda: #b0b0b0;
 }
 
 body {
@@ -24,6 +25,7 @@ body {
     color: var(--cor-texto);
     font-family: Arial, sans-serif;
     margin: 0;
+    transition: background-color 0.3s, color 0.3s;
 }
 
 header {
@@ -32,7 +34,6 @@ header {
     text-align: center;
     padding: 30px;
 }
-
 
 h1 {
     font-size: 36px;
@@ -52,15 +53,16 @@ nav {
 }
 
 nav a {
-    color:  var(--cor-clara);
+    color: var(--cor-clara);
     text-decoration: none;
     background-color: var(--cor-secundaria);
-    padding: 10px 15 px;
+    padding: 10px 15px;
     border-radius: 8px;
     margin: 5px;
     display: inline-block;
 }
-nav a:hover{
+
+nav a:hover {
     background-color: var(--cor-hover);
 }
 
@@ -70,10 +72,10 @@ main {
 }
 
 section {
-        background-color: var(--cor-superficie);
-        margin: 20px 0;
-        padding: 20px;
-        border-radius: 12px;
+    background-color: var(--cor-superficie);
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 12px;
 }
 
 img {
@@ -84,15 +86,17 @@ img {
     border-radius: 12px;
 }
 
-
-
 figcaption {
     text-align: center;
     font-size: 14px;
-    color:  var(--cor-legenda);
+    color: var(--cor-legenda);
     margin-top: 8px;
+    word-break: break-word;
 }
 
+figcaption a {
+    color: var(--cor-principal);
+}
 
 .card {
     background-color: var(--cor-card);
@@ -100,16 +104,16 @@ figcaption {
     margin: 15px 0;
     border-left: 6px solid var(--cor-principal);
     border-radius: 10px;
-    flex:1 1 300px;
+    flex: 1 1 300px;
 }
+
 .card h3 {
     margin-top: 0;
 }
 
-
 footer {
-    background-color:  var(--cor-rodape);
-    color:  var(--cor-clara);
+    background-color: var(--cor-rodape);
+    color: var(--cor-clara);
     text-align: center;
     padding: 20px;
     margin-top: 30px;
@@ -122,11 +126,11 @@ button {
     padding: 10px 15px;
     border-radius: 8px;
     cursor: pointer;
+    font-size: 16px;
 }
 
 button:hover {
     background-color: var(--cor-hover);
-    
 }
 
 .curtir {
@@ -134,19 +138,21 @@ button:hover {
     width: fit-content;
     margin: 20px auto;
 }
-.galeria{
-    display:flex;
-    gap:20px;
+
+.galeria {
+    display: flex;
+    gap: 20px;
     flex-wrap: wrap;
     justify-content: center;
 }
-.cards-curiosidades{
-display:flex;
-gap: 20px;
-flex-wrap: wrap;
+
+.cards-curiosidades {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
 }
 
-.btn-tema{
+.btn-tema {
     position: fixed;
     right: 20px;
     bottom: 20px;
@@ -154,4 +160,5 @@ flex-wrap: wrap;
     height: 50px;
     border-radius: 50%;
     font-size: 22px;
+    padding: 0;
 }
