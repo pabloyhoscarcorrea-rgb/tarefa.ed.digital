@@ -13,11 +13,11 @@
 
 .tema-escuro {
     --cor-fundo: #121212;
-    --cor-texto: #e0e0e0;
+    --cor-texto: #f1f1f1;
     --cor-principal: #2ecc71;
     --cor-superficie: #1e1e1e;
-    --cor-card: #2c2b3c;
-    --cor-legenda: #b0b0b0;
+    --cor-card: #2a2938;
+    --cor-legenda: #cccccc;
 }
 
 body {
